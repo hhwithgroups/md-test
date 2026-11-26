@@ -1,12 +1,12 @@
-<!DOCTYPE html>
-<meta charset="UTF-8"><body>
+<!DOCTYPE html><meta charset='UTF-8'><body>
 
 ---
 
-- _: "搜索: #-#-#- 清空　 #电影 #音乐 #bilibili #weixin"  
+- _: 搜索： #-#-#- 清空　 #周刊  
 
 - h2: 最近看过-2026-11  
   __:  
+
 
   - t: 世界最不知名的最强程序员，法布里斯·贝拉尔（Fabrice Bellard），写 ffmpeg  
     u: https://x.com/bigaiguy/status/2063903532575752211  
@@ -22,9 +22,11 @@
       个人网站 https://bellard.org/  
     d: 2026-11-11  
 
+
   - t: Fabrice Bellard's Home Page  
     u: https://bellard.org/  
     d: 2026-11-11  
+
 
   - t: 程序员的职业未来  
     u: https://github.com/ruanyf/weekly/blob/master/docs/issue-409.md  
@@ -51,6 +53,7 @@
       For the rest of us, the more interesting question is which tier we are choosing to consume from, and whether we are choosing it on purpose, or just because it was what the algorithm served us by default. I have my suspicions about the answer, but I would love to be wrong.  
     d: 2026-11-11  
 
+
   - t: 别一不小心，让看视频成为你主要的知识来源  
     u: https://www.bilibili.com/video/BV13f4y1p7eT/  
     c: |  
@@ -58,45 +61,52 @@
       视频平台关心的就是 你看视频这件事情本身  
     d: 2026-11-01  
 
+
   - t: 如何主动培养任何好习惯？10分钟理解目标与习惯  
     u: https://www.bilibili.com/video/BV1zNsge2Epm/  
-    c:  
-    - 09:55 你需要随时能够一抬头 就能够看到这个事情的进度  
+    c: 09:55 你需要随时能够一抬头 就能够看到这个事情的进度  
     d: 2026-11-01  
+
 
 - h2: 最近看过-2026-10  
   __:  
+
 
   - t: 可怕，字节几乎吞掉了中国网民一半的上网时间  
     u: https://www.eet-china.com/mp/a532037.html  
     d: 2026-10-22  
 
+
   - t: 科技爱好者周刊（第 414 期）：Jev 决策模型有什么用  
     u: https://github.com/ruanyf/weekly/blob/master/docs/issue-414.md  
-    c:  
-    - 第二个例子是《我用 Jev 为网页打分》。  
-    - 他让 Jev 根据这些标准，自动为新打开的网页打分（评分题）。这样一来，他不用读网页，就能知道内容的质量。  
-    - RSA 因数分解的新纪录  
-    - RSA 是一种常用的密钥算法。如果被破解，许多软件顿时就毫无秘密可言了。  
+    c: |  
+      第二个例子是《我用 Jev 为网页打分》。  
+      他让 Jev 根据这些标准，自动为新打开的网页打分（评分题）。这样一来，他不用读网页，就能知道内容的质量。  
+      RSA 因数分解的新纪录  
+      RSA 是一种常用的密钥算法。如果被破解，许多软件顿时就毫无秘密可言了。  
     d: 2026-10-20  
+
 
   - t: 科技爱好者周刊（第 415 期）：3D 版《看不见的城市》 (2026-10)  
     u: https://github.com/ruanyf/weekly/blob/master/docs/issue-415.md  
-    c:  
-    - 人们之所以喜欢聊天时一起喝啤酒、咖啡、吃午餐或晚餐，是因为食物和饮料让我们免于在整个谈话过程中必须说些什么的负担。  
-    - 通过英语来操作AI，一遍遍编辑提示词，试图获得最佳结果，这是一种不精确、缓慢且极其痛苦的做事方式。  
-    - 人类的思考将会减少。思考将日益成为一种休闲活动，就像动物驯化后的狩猎、印刷术发明后的书法、工业化后的木作、机动化后的骑马一样。  
+    c: |  
+      人们之所以喜欢聊天时一起喝啤酒、咖啡、吃午餐或晚餐，是因为食物和饮料让我们免于在整个谈话过程中必须说些什么的负担。  
+      通过英语来操作AI，一遍遍编辑提示词，试图获得最佳结果，这是一种不精确、缓慢且极其痛苦的做事方式。  
+      人类的思考将会减少。思考将日益成为一种休闲活动，就像动物驯化后的狩猎、印刷术发明后的书法、工业化后的木作、机动化后的骑马一样。  
     d: 2026-10-20  
+
 
   - t: 和AI聊天：短视频对人的行为有哪些潜在的影响？  
     u: https://chat.deepseek.com/share/9lk9rrn56vnhf6z7rv  
     d: 2026-10-18  
 
----
 
-</body>
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=10, minimum-scale=0.1, user-scalable=yes" />
-<style id='tmp'> body { line-height:1.5em; white-space:pre-wrap; background-color:#FAFCEB; } </style>
-<title>HH最近看过</title>
-<script>document.body.className+=' theme-card'</script>
-<script src="biji-view.js"></script>
+  - _: |  
+      </body>  
+      <meta name='viewport' content='width=device-width, initial-scale=1, maximum-scale=10, minimum-scale=0.1, user-scalable=yes' />
+      <style id='tmp'> body { line-height:1.5em; white-space:pre-wrap; background-color:#FAFCEB; } </style>
+      <title>HH最近看过</title>
+      <script> document.body.className += ' theme-card gray-link'; </script>
+      <script src='biji-view.js'></script>
+
+
